@@ -1,0 +1,12 @@
+/docs/
+/notes/
+/logs/
+
+/experiment/results/
+
+node_modules/
+.venv/
+
+.env
+
+README.md
